@@ -1,0 +1,6 @@
+{
+  "name": "CLE Energy Regs 2026",
+  "description": "Comprehensive CLE training guide and interactive presentation app by Tinetariro B. Mushoriwa on SI 120, 122, 128, and 129 of 2026, exploring legal impacts, NDS2 alignment, risks, investment structuring, and case studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
